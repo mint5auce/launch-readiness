@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   offline:
-    runs-on: ubuntu-latest
+    # Keep CPython 3.9 on a runner supported by setup-python.
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     strategy:
       matrix:

@@ -12,6 +12,18 @@ It gives no compliance certificate or legal opinion.
 
 ## Install in Codex
 
+### Using skills.sh
+
+From your project directory, run the [skills.sh CLI](https://skills.sh/docs/cli) to install the current version from GitHub.
+
+```sh
+npx skills add mint5auce/launch-readiness -a codex
+```
+
+For a personal installation across all projects, add `-g` to the command.
+
+### Manual installation
+
 Download [launch-readiness-v0.1.0.zip](https://github.com/mint5auce/launch-readiness/releases/download/v0.1.0/launch-readiness-v0.1.0.zip) and extract the folder named `launch-readiness`.
 Inspect its contents before installing.
 The [release notes](https://github.com/mint5auce/launch-readiness/releases/tag/v0.1.0) include the ZIP's SHA-256 checksum.
@@ -33,6 +45,9 @@ fi
 
 On Windows, copy the folder into `%USERPROFILE%\.agents\skills\launch-readiness`.
 For one project, place it at `.agents/skills/launch-readiness` under that project instead.
+
+### After installation
+
 Use one installation per scope and avoid duplicate copies.
 Start a fresh Codex session in the product you want to review and select `$launch-readiness`.
 See [Codex skill discovery](https://developers.openai.com/codex/skills/) for supported locations.
