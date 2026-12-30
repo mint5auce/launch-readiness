@@ -1,0 +1,20 @@
+# Reviews, drafts and local evidence
+/reports/
+/output/
+/private/
+/dist/
+launch-readiness-*.md
+*.private.md
+*.local.md
+*.log
+.env
+.env.*
+!.env.example
+
+# Tooling
+__pycache__/
+*.py[cod]
+.coverage
+.pytest_cache/
+.venv/
+.DS_Store

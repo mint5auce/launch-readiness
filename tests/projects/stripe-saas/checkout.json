@@ -1,0 +1,9 @@
+{
+  "mode": "subscription",
+  "currency": "gbp",
+  "price": {"unit_amount": 14400, "recurring": {"interval": "year"}},
+  "subscription_data": {"trial_period_days": 7},
+  "portal": {"features": {"subscription_cancel": {"enabled": false}}},
+  "support": {"cancellation": "email only"},
+  "confirmation": "payment receipt"
+}

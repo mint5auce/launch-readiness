@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch Readiness"
+  short_description: "Check launch readiness across the UK, EU and US"
+  default_prompt: "Use $launch-readiness to assess this release for the UK, EU and US, compare earlier reviews and tell me what can ship, what needs evidence and what can wait."

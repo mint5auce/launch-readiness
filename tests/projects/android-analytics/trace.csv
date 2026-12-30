@@ -1,0 +1,5 @@
+phase,event,fields
+clean launch,outbound,open+install_id
+first screen,dialog shown,none
+decline,choice stored,none
+returning launch,outbound,open+install_id

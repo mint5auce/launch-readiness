@@ -1,0 +1,12 @@
+{
+  "offline": {
+    "modules": ["practice"],
+    "network_capability": false,
+    "observations": ["no identifiers", "no requests", "progress resets on exit"]
+  },
+  "voice-pilot": {
+    "modules": ["practice", "voice"],
+    "network_capability": true,
+    "observations": ["child selected Continue", "name and recorded voice sent to vendor"]
+  }
+}
