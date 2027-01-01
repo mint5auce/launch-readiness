@@ -1,28 +1,50 @@
 # Launch Readiness
 
-**v0.1.0** · [MIT licence](LICENSE) · [30 review topics](references/checks.md) · [Example report](examples/offline-cli.md)
+[![Installs on skills.sh](https://skills.sh/b/mint5auce/launch-readiness)](https://skills.sh/mint5auce/launch-readiness) · **v0.1.0** · [MIT licence](LICENSE) · [Install](#install) · [30 review topics](references/checks.md) · [Worked examples](#worked-examples)
 
-Launch Readiness is an agent skill that helps you decide whether to invite beta testers, submit to a store or open a service to a new market.
-It reviews what the release actually contains, compares it with your promises and gives you a short decision with supporting evidence.
+Launch Readiness is an agent skill that compares what you promise users with what your product actually does.
+Before you open a beta, submit to an app store or enter a new market, it tells you what can ship, what to hold back and how to verify each fix.
 
-The skill covers apps, websites, online services, command-line packages and connected products.
-It screens the UK, EU and US separately.
-A review can recommend proceeding, proceeding with specific exclusions or deferring the affected release.
-It gives no compliance certificate or legal opinion.
+The pre-launch checklist covers privacy (including GDPR), licensing, subscriptions, consumer protection and app store requirements.
+Use it to review apps, websites, SaaS products, command-line packages and connected products.
+The skill assesses the UK, EU and US separately and gives no compliance certificate or legal opinion.
 
-## Install in Codex
+## Fictional example - a Stripe subscription
+
+Loom Ledger is a fictional SaaS product.
+The review compares its [advertised offer](tests/projects/stripe-saas/RELEASE.md) with its [proposed Stripe settings](tests/projects/stripe-saas/checkout.json).
+No live checkout was used and nobody was charged.
+
+| Check | Advertised offer | Proposed checkout |
+| --- | --- | --- |
+| Free trial | 14 days | 7 days |
+| Billing | £12 a month | £144 a year |
+| Cancellation | Online | Email support only |
+
+Someone signing up on 15 January could face a first charge of **£144 on 22 January** instead of **£12 on 29 January**.
+The review recommends **deferring sign-ups** until Loom Ledger aligns the offer and checkout and tests billing, cancellation and refunds in each market.
+
+[Read the full report](examples/stripe-saas.md) · [Read the shareable summary](examples/stripe-saas.shareable.md)
+
+## Install
 
 ### Using skills.sh
 
-From your project directory, run the [skills.sh CLI](https://skills.sh/docs/cli) to install the current version from GitHub.
+From your project directory, run the [skills.sh CLI](https://skills.sh/docs/cli) and select your agent if prompted.
+
+```sh
+npx skills add mint5auce/launch-readiness
+```
+
+To install for Codex only, use this command instead.
 
 ```sh
 npx skills add mint5auce/launch-readiness -a codex
 ```
 
-For a personal installation across all projects, add `-g` to the command.
+For a personal installation across all projects, add `-g` to either command.
 
-### Manual installation
+### Manual installation for Codex
 
 Download [launch-readiness-v0.1.0.zip](https://github.com/mint5auce/launch-readiness/releases/download/v0.1.0/launch-readiness-v0.1.0.zip) and extract the folder named `launch-readiness`.
 Inspect its contents before installing.
@@ -49,7 +71,8 @@ For one project, place it at `.agents/skills/launch-readiness` under that projec
 ### After installation
 
 Use one installation per scope and avoid duplicate copies.
-Start a fresh Codex session in the product you want to review and select `$launch-readiness`.
+Start a fresh session in your project and select the `launch-readiness` skill in your agent.
+In Codex, type `$launch-readiness` to select it.
 See [Codex skill discovery](https://developers.openai.com/codex/skills/) for supported locations.
 
 The review instructions work without Python.
@@ -62,6 +85,7 @@ An offline review flags requirements it could not confirm.
 Start with your product directory open.
 Include your release channel, audience and markets when known.
 The skill can work with source, representative files, packaged builds, supplied settings, test results and earlier assessments.
+In agents other than Codex, select the skill and omit the `$launch-readiness` prefix below.
 
 | Scope | Example prompt |
 | --- | --- |

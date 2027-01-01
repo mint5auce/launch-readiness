@@ -1,6 +1,11 @@
 ---
 name: launch-readiness
-description: Review an app, website, service, package or connected product before a beta, launch or market expansion. Use for full launch reviews, focused privacy or licensing questions and changes since prior reports, including UK, EU and US scope. Can prepare a shareable summary. Leave routine code review, remediation and deployment to their own workflows.
+description: >-
+  Pre-launch checklist and release readiness review for apps, websites, SaaS, packages and connected products in the UK, EU and US.
+  Check privacy (including GDPR), licensing, subscriptions, consumer protection and app store requirements.
+  Use before a beta, store submission or market expansion for an evidence-based go/no-go recommendation, a focused check or a comparison with earlier reviews.
+  Can prepare a shareable summary.
+  Leave routine code review, remediation and deployment to their own workflows.
 license: MIT
 metadata:
   version: "0.1.0"
@@ -8,7 +13,10 @@ metadata:
 
 # Launch readiness
 
-Help the owner decide what can ship to whom, what needs attention first and what can wait.
+Launch Readiness compares what a product promises users with what it actually does.
+A full review covers 30 checks across the UK, EU and US and recommends whether to proceed, limit the release or defer it.
+For each launch blocker, show the evidence, what needs to change and how to retest it.
+
 Review read-only by default.
 Do not turn a review into remediation, legal certification or permission to publish.
 
